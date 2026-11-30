@@ -9,3 +9,7 @@ Learning Git and GitHub as a CS student.
 - GitHub
 - Branches
 - Collaboration
+
+## Branch Practice
+
+Learning how branches and merges work.
